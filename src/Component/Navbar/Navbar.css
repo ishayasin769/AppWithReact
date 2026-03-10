@@ -1,0 +1,106 @@
+/* Navbar */
+.navbar {
+    width: 100%;
+    padding: 15px 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition: all 0.4s ease;
+}
+
+/* Scroll Effect */
+.navbar.scrolled {
+    background: rgba(116, 115, 115, 0.7);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Logo */
+.logo img {
+    height: 50px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+}
+
+/* Menu */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Menu Items */
+.navbar ul li {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Underline Animation */
+.navbar ul li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: #4f46e5;
+    transition: width 0.3s ease;
+}
+
+.navbar ul li:hover::after {
+    width: 100%;
+}
+
+.navbar ul li:hover {
+    color: #4f46e5;
+}
+
+/* Contact Button */
+.navbar ul li .btn {
+    padding: 8px 20px;
+    background-color: #4f46e5;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navbar ul li .btn:hover {
+    background-color: #6366f1;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .navbar {
+        padding: 12px 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .logo img {
+        height: 42px;
+    }
+}

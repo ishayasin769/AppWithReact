@@ -1,0 +1,81 @@
+.programs {
+    width: 90%;
+    margin: 80px auto;
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.program {
+    flex-basis: 31%;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+
+    transition: transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.program:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+.program>img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+.program:hover>img {
+    transform: scale(1.1);
+}
+/* Overlay */
+
+.caption {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: linear-gradient(rgba(0, 15, 152, 0.6), rgba(0, 15, 152, 0.85));
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+    padding: 20px;
+
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.program:hover .caption {
+    opacity: 1;
+    transform: translateY(0);
+}
+.caption img {
+    width: 100px;
+    filter: brightness(0) invert(1);
+     height: auto;
+     margin-bottom: 12px;
+}
+.caption h3 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.caption p {
+    font-size: 14px;
+    opacity: 0.9;
+}
