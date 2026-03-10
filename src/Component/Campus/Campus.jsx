@@ -4,7 +4,7 @@ import './Campus.css'
 const Campus = () => {
   return (
     <div className='campus'>
-      
+      <h1>Campus</h1>
     </div>
   )
 }
