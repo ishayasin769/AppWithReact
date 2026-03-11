@@ -4,6 +4,7 @@ import Hero from './Component/Navbar/Hero/hero'
 import Programms from './Component/Programms/Programms'
 import Title from './Component/Title/Title'
 import About from './Component/AboutSection/About'
+import Campus from './Component/Campus/Campus'
 
 const App = () => {
   return (

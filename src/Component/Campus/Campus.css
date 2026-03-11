@@ -1,0 +1,55 @@
+.campus {
+    width: 90%;
+    margin: 100px auto;
+    text-align: center;
+    /* background-color: #d7d7d7; */
+    padding: 60px 40px;
+    border-radius: 15px;
+}
+
+.campus-title h3 {
+    color: #4f46e5;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.campus-title h2 {
+    font-size: 34px;
+    margin-bottom: 40px;
+}
+
+/* gallery */
+
+.campus-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.campus-gallery img {
+    width: 100%;
+    border-radius: 15px;
+    height: 230px;
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.campus-gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* button */
+
+
+
+/* responsive */
+
+@media(max-width:900px) {
+
+    .campus-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}

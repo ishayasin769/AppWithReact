@@ -31,3 +31,18 @@ a{
   align-items: center;
   justify-content: center;
 }
+.dark-btn {
+  padding: 12px 30px;
+  background: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dark-btn:hover {
+  background: #6366f1;
+  transform: translateY(-2px);
+}
